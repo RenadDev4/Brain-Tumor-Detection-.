@@ -74,6 +74,6 @@ Future Work
 - إضافة صور MRI معززة بالتباين لزيادة القدرة على التمييز بين الأنسجة.  
 
 
-👩‍💻 Renad Saud Alotaibi 
+Renad Saud Alotaibi 
 
 Personal Contribution: MobileNetV2
